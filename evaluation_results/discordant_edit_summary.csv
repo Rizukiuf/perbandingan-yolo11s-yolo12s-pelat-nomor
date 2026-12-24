@@ -1,0 +1,5 @@
+non_exact_model,non_exact_error_type,pairs
+yolo11s,deletion,2
+yolo11s,substitution,8
+yolo12s,deletion,2
+yolo12s,substitution,9

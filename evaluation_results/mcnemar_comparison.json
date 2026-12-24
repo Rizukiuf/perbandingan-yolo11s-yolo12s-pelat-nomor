@@ -1,0 +1,20 @@
+{
+  "paired_test_images": 167,
+  "n11_both_exact": 141,
+  "n10_y11_only_exact": 11,
+  "n01_y12_only_exact": 10,
+  "n00_neither_exact": 5,
+  "n_d_discordant": 21,
+  "discordant_unique_gt_strings": 20,
+  "discordant_repeated_gt_string_groups": 1,
+  "EMR_y11": 0.9101796407185628,
+  "EMR_y12": 0.9041916167664671,
+  "CER_y11": 0.012274959083469721,
+  "CER_y12": 0.014729950900163666,
+  "p_exact": 1.0,
+  "alpha": 0.05,
+  "reject_H0_at_alpha": false,
+  "p_mid": 0.8318119049072265,
+  "chi2_no_cc": 0.047619047619047616,
+  "p_asymptotic_no_cc": 0.8272593465627114
+}

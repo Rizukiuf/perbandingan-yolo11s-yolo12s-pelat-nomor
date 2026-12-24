@@ -1,0 +1,4 @@
+split,images,unique_gt_strings,repeated_gt_string_groups,images_in_repeated_gt_groups,max_images_per_gt_string
+train,1249,1183,64,130,3
+valid,250,236,14,28,2
+test,167,159,8,16,2

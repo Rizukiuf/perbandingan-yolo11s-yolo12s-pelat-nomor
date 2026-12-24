@@ -1,0 +1,19 @@
+# Lingkungan dan berkas sementara
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.cache
+
+# Hasil pembagian dataset: dibuat ulang oleh 1_bagi_dataset.ipynb
+datasets/IDNumberPlate_split/
+
+# Keluaran validasi Ultralytics
+evaluation_results/ultralytics_val/
+evaluation_results/visualisasi/validasi/
+
+# Bobot: hanya dua konfigurasi terpilih yang disimpan
+*.pt
+runs/**/*.jpg
+runs/**/*.png
+!runs/detect/y11s/yolo11s_640_lr0005_b08/weights/best.pt
+!runs/detect/y12s/yolo12s_640_lr0001_b32/weights/best.pt

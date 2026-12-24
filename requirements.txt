@@ -1,0 +1,11 @@
+# Pasang PyTorch 2.10.0 (CUDA 13.0) terlebih dahulu, lihat README.md.
+ultralytics==8.4.21
+supervision==0.29.1
+numpy==2.4.6
+pandas==2.3.3
+scipy==1.17.1
+matplotlib==3.11.1
+opencv-python==5.0.0.93
+PyYAML==6.0.3
+tabulate==0.10.0
+ipykernel==7.3.0

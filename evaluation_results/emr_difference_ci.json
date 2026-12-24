@@ -1,0 +1,12 @@
+{
+  "paired_test_images": 167,
+  "n10_y11_only_exact": 11,
+  "n01_y12_only_exact": 10,
+  "EMR_y11": 0.9101796407185628,
+  "EMR_y12": 0.9041916167664671,
+  "EMR_difference_y11_minus_y12": 0.005988023952095809,
+  "confidence_level": 0.95,
+  "CI_lower": -0.0496949578060206,
+  "CI_upper": 0.061529277332647826,
+  "method": "Wald interval with Bonett-Price adjustment"
+}
